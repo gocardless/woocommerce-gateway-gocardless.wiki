@@ -88,6 +88,21 @@ Direct Debit (GoCardless) only appears as a payment method if the customer’s b
 | Switzerland    |
 | United Kingdom |
 | United States  |
+|Andorra|
+|Aland Islands|
+|French Guiana|
+|Guadeloupe|
+|Martinique|
+|Mayotte|
+|Saint Barthélemy|
+|Saint Martin (French part)|
+|Réunion|
+|Saint Pierre and Miquelon|
+|Vatican City State|
+|Gibraltar|
+|Guernsey|
+|Jersey|
+|Isle of Man|
 
 ---
 
