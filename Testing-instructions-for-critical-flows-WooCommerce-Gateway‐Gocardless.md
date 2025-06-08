@@ -159,6 +159,13 @@ Sandbox Test transactions using [GoCardless test credentials](https://href.li/?h
 1.  After establishing a connection with GoCardless, the extension should now establish a connection with the GoCardless.
 2. The "Disconnect from GoCardless" button can be found.
 
+<details>
+  <summary>Screenshot</summary>
+
+<img width="1195" alt="image" src="https://github.com/user-attachments/assets/ab32270f-3eb5-4b3e-9fae-e4a9c09e7bc6" />
+
+<details>
+
 ---
 
 ### **Gocardleess Setting > Enable / Disable**
