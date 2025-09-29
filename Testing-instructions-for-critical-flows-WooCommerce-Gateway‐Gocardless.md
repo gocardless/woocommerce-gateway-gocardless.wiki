@@ -913,4 +913,40 @@ https://github.com/user-attachments/assets/633a0964-f1a3-47c1-b9ca-f09764b6d461
 1. Confirm that a new user account should not created with the provided email.
 1. The guest user’s data is recorded under WooCommerce > Customers but without creating an associated user account.
 
+---
 
+### Validate GoCardless Account Token Expiry Across Multiple Sites
+
+**Preconditions:**
+
+1. GoCardless plugin installed and active on both Site A and Site B.
+2. A valid GoCardless account available for testing.
+3. Payment > Gocardless > Enable > Log debug messages
+
+Test Steps:
+1.Connect a GoCardless account on Site A.
+2.Place an order on Site A and verify the payment works successfully.
+3.Connect the same GoCardless account on Site B.
+•This action should invalidate the token on Site A.
+4.On Site A, attempt to place an order.
+5.The order fails due to a token error.
+6.Refresh the checkout page on Site A.
+7.The GoCardless payment gateway is no longer available.
+8.Log in to wp-admin of Site A.
+7.Navigate to WooCommerce > Settings > Payments > GoCardless.
+8.Refresh the settings page multiple times.
+9.Go to WooCommerce > Status > Logs and open the GoCardless logs.
+10.No repeated /creditors API calls with 401 failures are present.
+11.Reconnect the GoCardless account on Site A.
+12.Place a new order.
+13.Order completes successfully using GoCardless.
+
+**Expected Result:**
+1. When the same GoCardless account is connected on a different site, the token on the first site becomes invalid.
+1. The first site shows a reconnect notice in wp-admin.
+1. No infinite/repeated failed API calls should occur.
+1. After reconnecting, payments should work as expected.
+
+[PR](https://github.com/gocardless/woocommerce-gateway-gocardless/pull/94)
+
+---
