@@ -950,3 +950,38 @@ Test Steps:
 [PR](https://github.com/gocardless/woocommerce-gateway-gocardless/pull/94)
 
 ---
+
+### PayTo Payment 
+
+**Preconditions:**
+
+* WooCommerce active with AUD currency
+* GoCardless sandbox connected with PayTo enabled
+* fallback_enabled = ON
+
+**Steps:**
+
+1. Go to WooCommerce → Settings → Payments → GoCardless
+2. Enable PayTo, set title/description, and save
+3. Go to Checkout (AU customer, AUD cart)
+4. Verify PayTo appears as a separate option
+5. Place order using PayTo and complete payment flow
+6. Check order status and payment details
+7. Save payment method and reuse for second order
+8. Test negative cases:
+    * Non-AU country
+    * Non-AUD currency
+    * PayTo disabled
+9. Perform refund (full & partial) from admin
+
+**Expected Result:**
+
+* PayTo is configurable under GoCardless settings
+* Visible only for AU + AUD + enabled account
+* Order completes successfully with correct payment ID
+* Saved PayTo method reusable and labelled correctly
+* Subscriptions / Pre-orders work correctly
+* Refund process successfully
+* PayTo is not available in invalid scenarios (Non-Australia countries)
+
+[Related PR](https://github.com/gocardless/woocommerce-gateway-gocardless/pull/141)
