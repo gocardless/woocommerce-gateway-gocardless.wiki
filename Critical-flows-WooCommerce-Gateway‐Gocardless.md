@@ -27,3 +27,6 @@
 |Merchant | Guest User checkout | Guest user Creation and Payment Processing via GoCardless During Checkout |[Refer](https://github.com/woocommerce/woocommerce-gateway-gocardless/wiki/Testing-instructions-for-critical-flows-WooCommerce-Gateway%E2%80%90Gocardless#guest-user-creation-and-payment-processing-via-gocardless-during-checkout)|
 |Merchant | Guest User checkout | Guest customers when a default customer location is not set |[Refer](https://github.com/woocommerce/woocommerce-gateway-gocardless/wiki/Testing-instructions-for-critical-flows-WooCommerce-Gateway%E2%80%90Gocardless#guest-customers-when-a-default-customer-location-is-not-set)|
 |Merchant | Validate GoCardless Account | Validate GoCardless Account Token Expiry Across Multiple Sites |[Refer](https://github.com/gocardless/woocommerce-gateway-gocardless/wiki/Testing-instructions-for-critical-flows-WooCommerce-Gateway%E2%80%90Gocardless#validate-gocardless-account-token-expiry-across-multiple-sites)|
+|Merchant | PayTo | PayTo Payment Gateway |[Refer](https://github.com/gocardless/woocommerce-gateway-gocardless/wiki/Testing-instructions-for-critical-flows-WooCommerce-Gateway%E2%80%90Gocardless#payto-payment)|
+
+    
